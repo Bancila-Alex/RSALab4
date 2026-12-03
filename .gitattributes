@@ -1,0 +1,7 @@
+# Normalise line endings in the repository; Visual Studio files use CRLF in the working copy.
+* text=auto
+*.cpp     text eol=crlf
+*.h       text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+*.slnx    text eol=crlf

@@ -1,0 +1,21 @@
+# Visual Studio cache and user settings
+.vs/
+*.user
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build output (x64/Debug, Lab4/x64/Debug, ...)
+x64/
+x86/
+Win32/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.recipe
